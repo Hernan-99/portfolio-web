@@ -19,19 +19,13 @@ export const PersonalProfile = () => {
           Hola, soy Hernán Sánchez
         </h1>
         <p>
-          Desarrollador Fullstack con mayor enfoque en Frontend, actualmente
-          cuento con 2 años de experiencia. Destaco de mi la proactividad, el
-          entusiasmo y motivación por seguir aprendiendo nuevas tecnologías y
-          metodologías.
-        </p>
-        <p>
           Ademas del desarrollo de software, una de mis mas grandes pasiones es
           el diseño UX/UI, ya que considero que es una habilidad indispensable
           para lograr crear interfaces visualmente atractivas, funcionales y
           accesibles a los distintos usuarios.
         </p>
         <p>
-          Actualmente, resido en Buenos Aires, Argentina, y estoy en busca de
+          Actualmente, resido en Buenos Aires, Argentina, y estoy abierto a
           nuevos desafíos que me permitan seguir creciendo tanto personal como
           profesionalmente para seguir desarrollando mis habilidades y aportar
           mis conocimientos dentro de un equipo dinámico, a traves de un enfoque

@@ -20,7 +20,7 @@ const Hero = () => {
 
   return (
     <section className={`hero ${theme === "dark" ? "hero" : "heroLightMode"}`}>
-      <Badge title="Desarrollador Frontend Jr" />
+      <Badge title="Desarrollador De Software" />
       <div className={`${styles.dvi}`}>
         <ProfileImg img={ImgProfile} alt="imagen de perfil" />
         <div className={`${styles.containerText}`}>
@@ -30,12 +30,23 @@ const Hero = () => {
               theme === "dark" ? "text-dark" : "text-light"
             }`}
           >
-            Actualmente cuento con aproximadamente 2 años de experiencia como
-            desarrollador, mi perfil es orientado a frontend, aunque también
-            tuve la oportunidad de desempeñarme como fullstack. Mi objetivo
-            actual es encontrar nuevos desafíos que me permitan continuar
-            desarrollando mis habilidades y aportar valor dentro de un equipo
-            dinámico y orientado a resultados.
+            Desarrollador de Software enfocado en el desarrollo Frontend.
+            Actualmente formo parte del equipo de{" "}
+            <a
+              href="https://wheelingsoft.com/about/"
+              style={{ color: "#fa8e3c" }}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Wheeling Software
+            </a>{" "}
+            como Frontend Developer, donde trabajo en la creación, integración y
+            mejora de interfaces de sistemas para distintos clientes. Cuento
+            también con experiencia en desarrollo Fullstack, lo que me permite
+            comprender el funcionamiento integral de las aplicaciones.
+            Actualmente estoy disponible para nuevos desafíos que me permitan
+            continuar desarrollando mis habilidades y aportar valor dentro de un
+            equipo dinámico y orientado a resultados.
           </p>
         </div>
       </div>

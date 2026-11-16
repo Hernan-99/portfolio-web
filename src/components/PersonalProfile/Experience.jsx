@@ -16,10 +16,15 @@ export const Experience = () => {
       <article className={styles.containerExp}>
         {experience.map((exp, i) => (
           <div key={i} className={styles.badgeExp}>
-            <h4 className={styles.position}>
-              {exp.position} |{" "}
-              <span style={{ color: "#02aab0" }}>{exp.company}</span>
-            </h4>
+            <div style={{ display: "flex", justifyContent: "space-between" }}>
+              <div>
+                <h4 className={styles.position}>
+                  {exp.position} |{" "}
+                  <span style={{ color: "#02aab0" }}>{exp.company}</span>
+                </h4>
+              </div>
+              <span style={{ color: "#02aab0", fontSize: "0.9rem", fontWeight: "bold" }}>{exp.duration}</span>
+            </div>
             <p
               style={{
                 fontSize: "0.95rem",

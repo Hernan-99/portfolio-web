@@ -4,6 +4,7 @@ import styles from "./Footer.module.css";
 
 export const Credits = ({ copywrite, linkedin, github }) => {
   const { theme } = useContext(ThemeContext);
+
   return (
     <div
       className={`copywirte dark-mode ${

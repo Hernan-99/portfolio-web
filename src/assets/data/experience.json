@@ -2,7 +2,7 @@
   {
     "company": "Wheeling Software",
     "position": "Desarrollador Frontend",
-    "task": "Actualmente me desempeño como desarrollador frontend participando en el diseño, construcción y mantenimiento de software para distintos clientes de EEUU. Junto con mi equipo trabajo en el desarrollo de aplicaciones utilizando principalmente HTML, CSS, Tailwind, JavaScript, TypeScript y el ecosistema de React, aplicando buenas prácticas y asegurando un rendimiento óptimo, hasta el momento contribuí en la integración de librerias externas, API's y demas, optimización tiempos de carga y respuesta, documentación técnica. Metodologías ágiles (scrum | kanban). Ademas estoy profundizando en nuevos conocimientos de la nube de aws (s3, buckets, etc).",
+    "task": "Actualmente me desempeño como desarrollador frontend. Me especializo en el desarrollo de aplicaciones adaptables (responsive), accesibles y de alto rendimiento, principalmente con el ecosistema de react y typescript, frameworks de JavaScript modernos y sistemas de diseño escalables, aplicando buenas prácticas y asegurando un rendimiento óptimo, contribuyo en la integración de librerias externas, integración de API's y backend, optimización tiempos de carga y respuesta, documentación técnica. Metodologías ágiles (scrum | kanban).",
     "stack": [
       "HTML5",
       "CSS3",
@@ -11,20 +11,22 @@
       "TypeScript",
       "React",
       "React router",
+      "TanStackQuery",
       "Axios",
       "Vite",
       "API RESTful",
       "Git",
       "GitHub",
       "GitFlow",
-      "AWS - CodeCommit",
+      "AWS",
       "Metodologías ágiles (Scrum | Kanban)"
-    ]
+    ],
+    "duration": "02/2026 - Actualidad"
   },
   {
     "company": "Weblabor MX",
     "position": "Desarrollador Frontend | Fullstack",
-    "task": "Formé parte del equipo de desarrollo de Weblabor MX como fullstack orientado al frontend. Construí interfaces interactivas usando TALL Stack (Tailwind, Alpine, Livewire y Laravel) y Vue 3, integrando componentes y servicios de terceros. También participe en el desarrollo de APIs RESTful internas con PHP, Laravel y MySQL, además de realizar mantenimiento, mejoras funcionales y soporte continuo. Trabajé bajo metodologías ágiles. (kanban).",
+    "task": "Formé parte del equipo de desarrollo de Weblabor MX como fullstack orientado al frontend. Construí interfaces interactivas usando TALL Stack (Tailwind, Alpine, Livewire y Laravel), React y otros frameworks modernos de javascript, integrando componentes y servicios de terceros. También participe en el desarrollo de APIs RESTful internas con PHP, Laravel y MySQL, además de realizar mantenimiento, mejoras funcionales y soporte continuo. Trabajé bajo metodologías ágiles. (kanban).",
     "stack": [
       "HTML5",
       "CSS3",
@@ -32,7 +34,8 @@
       "JavaScript",
       "TypeScript",
       "Inertia",
-      "Vue.js",
+      "React.js",
+      "Angular",
       "Alpine.js",
       "PHP",
       "Laravel",
@@ -40,7 +43,7 @@
       "Java",
       "Spring Boot",
       "Figma",
-      "MySQL",
+      "PostgreSQL",
       "API RESTful",
       "MVC",
       "Pruebas cruzadas",
@@ -51,7 +54,8 @@
       "AWS - CodeCommit",
       "Figma",
       "Metodologías ágiles (Kanban)"
-    ]
+    ],
+    "duration": "08/2022 - 05/2025"
   },
   {
     "company": "CTeam",
@@ -72,22 +76,24 @@
       "Photoshop",
       "Illustrator",
       "Metodologías ágiles (Kanban)"
-    ]
+    ],
+    "duration": "01/2022 - 08/2022"
   },
   {
-    "company": "PC Ryzer's",
-    "position": "Soporte técnico",
-    "task": "Di soporte técnico de forma remota y on site a distintos clientes, me encargaba de tareas como solucionar incidencias técnicas, soporte para software como antivirus, instalaciones, diagnóstico y demás.",
+    "company": "Freelance",
+    "position": "Desarrollador Web",
+    "task": "Me desempeñé como desarrollador web freelance para distintos clientes, desarrollando y manteniendo sitios y aplicaciones web con HTML5, CSS3, JavaScript, Bootstrap, frameworks de JavaScript como react, WordPress, entre otras. Realicé diseños adaptables a dispositivos móviles, implementé interfaces de usuario y brindé soporte técnico y resolución de errores.",
     "stack": [
-      "Hardware",
-      "Software",
-      "AnyDesk",
-      "Trello",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "React",
+      "WordPress",
       "Gestión de tickets",
-      "Soporte on-site",
-      "Soporte remoto",
-      "Diagnóstico",
-      "Instalación de SO"
-    ]
+      "Soporte de aplicaciones",
+      "Diagnóstico"
+    ],
+    "duration": "03/2021 - 01/2022"
   }
 ]
