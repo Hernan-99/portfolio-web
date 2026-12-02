@@ -30,8 +30,8 @@ const Hero = () => {
               theme === "dark" ? "text-dark" : "text-light"
             }`}
           >
-            Desarrollador de Software enfocado en el desarrollo Frontend.
-            Actualmente formo parte del equipo de{" "}
+            Desarrollador de Software con 2 años de experiencia. Actualmente
+            formo parte del equipo de{" "}
             <a
               href="https://wheelingsoft.com/about/"
               style={{ color: "#fa8e3c" }}
