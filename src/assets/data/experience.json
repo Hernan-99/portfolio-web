@@ -25,28 +25,26 @@
   },
   {
     "company": "Weblabor MX",
-    "position": "Desarrollador Frontend | Fullstack",
-    "task": "Formé parte del equipo de desarrollo de Weblabor MX como fullstack orientado al frontend. Construí interfaces interactivas usando TALL Stack (Tailwind, Alpine, Livewire y Laravel), React y otros frameworks modernos de javascript, integrando componentes y servicios de terceros. También participe en el desarrollo de APIs RESTful internas con PHP, Laravel y MySQL, además de realizar mantenimiento, mejoras funcionales y soporte continuo. Trabajé bajo metodologías ágiles. (kanban).",
+    "position": "Desarrollador Fullstack",
+    "task": "Me desempeñe fullstack, implementando interfaces de usuario mediante tecnologías frontend principalmente React/Next/Angular, complementando el desarrollo con librerías de terceros e integración de APIs internas y de terceros. Además lleve adelante tareas de backend, participando en el desarrollo y optimización de APIs RESTful utilizando Node.js (nest/express) con TypeScript. Mi rol como full stack me permitió llevar adelante mi trabajo de punta a punta para poder realizar mantenimiento de sistemas y mejoras funcionales.",
     "stack": [
       "HTML5",
       "CSS3",
       "TailwindCSS",
       "JavaScript",
       "TypeScript",
-      "Inertia",
-      "React.js",
+      "React",
+      "Next",
       "Angular",
-      "Alpine.js",
-      "PHP",
-      "Laravel",
-      "Livewire",
-      "Java",
-      "Spring Boot",
+      "Node.js",
+      "TypeScript",
+      "Nest",
+      "Express",
       "Figma",
       "PostgreSQL",
       "API RESTful",
       "MVC",
-      "Pruebas cruzadas",
+      "Testing",
       "Postman - Insomnia",
       "Git",
       "GitHub",
@@ -55,12 +53,12 @@
       "Figma",
       "Metodologías ágiles (Kanban)"
     ],
-    "duration": "08/2022 - 05/2025"
+    "duration": "08/2024 - 05/2025"
   },
   {
     "company": "CTeam",
-    "position": "Desarrollador y Diseñador web",
-    "task": "Estuve acargo del diseño, desarrollo y mantenimiento de sitios web, optimizando rendimiento, hosting y SSL. Personalización de plantillas y templates. Diseño web - diseño multimedia.",
+    "position": "Desarrollador web",
+    "task": "Desarrollo, optimización y mantenimiento de sitios web. Me encargue de llevar la implementación de diseños-prototipos de figura a código, además tuve otras funciones técnicas relacionadas al deploy (configuración del cloudflare, renovación de dominios, SSL, entre otros).",
     "stack": [
       "HTML5",
       "CSS3",
@@ -80,9 +78,9 @@
     "duration": "01/2022 - 08/2022"
   },
   {
-    "company": "Freelance",
+    "company": "Workana",
     "position": "Desarrollador Web",
-    "task": "Me desempeñé como desarrollador web freelance para distintos clientes, desarrollando y manteniendo sitios y aplicaciones web con HTML5, CSS3, JavaScript, Bootstrap, frameworks de JavaScript como react, WordPress, entre otras. Realicé diseños adaptables a dispositivos móviles, implementé interfaces de usuario y brindé soporte técnico y resolución de errores.",
+    "task": "Me desempeñé como desarrollador web freelance para distintos clientes, desarrollando y manteniendo sitios y aplicaciones web con frameworks modernos, principalmente React con TypeScript/JavaScript, Bootstrap, Tailwind, entre otros. Realicé diseños adaptables a dispositivos móviles, implementé interfaces de usuario y desarrollé APIs con Node.js. Además brindé soporte técnico a aplicaciones y resolución de errores. ",
     "stack": [
       "HTML5",
       "CSS3",
